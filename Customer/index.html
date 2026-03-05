@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng thống kê</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Bảng thống kê</h2>
+
+    <div class="form-group">
+        <label>Fullname_Customer</label>
+        <input type="text" id="name">
+
+        <label>Id_Pro</label>
+        <input type="text" id="id">
+
+        <label>Name_Pro</label>
+        <input type="text" id="prname">
+
+        <label>Quantity_Pro</label>
+        <input type="text" id="qty">
+
+        <label>Price_Pro</label>
+        <input type="text" id="price">
+    </div>
+
+    <div class="btn-group">
+        <button onclick="save()">Save</button>
+        <button onclick="show()">Show</button>
+        <button onclick="resetForm()">Reset</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Customer</th>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Discount</th>
+                <th>Amount</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="tbl"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
